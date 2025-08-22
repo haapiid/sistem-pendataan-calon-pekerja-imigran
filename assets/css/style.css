@@ -1,0 +1,72 @@
+.card-header {
+    font-size: 16px;
+    font-weight: bold;
+ }
+ 
+ .card-body {
+    font-size: 14px;
+ }
+ 
+ .card-title {
+    font-size: 18px;
+ }
+ 
+ .card-text {
+    font-size: 14px;
+ }
+ 
+ h2 {
+    text-align: center;
+    margin-bottom: 30px;
+ }
+
+ /* assets/css/style.css */
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+.card-header {
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #007bff;
+    color: white;
+}
+
+.card-body {
+    font-size: 14px;
+}
+
+.card-title {
+    font-size: 18px;
+}
+
+.card-text {
+    font-size: 14px;
+}
+
+/* Styling untuk link di akses fitur */
+.card-body ul li a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.card-body ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Tampilan Card */
+.card {
+    border-radius: 8px;
+}
+
+.card-footer {
+    background-color: #f8f9fa;
+}
+
+ 
